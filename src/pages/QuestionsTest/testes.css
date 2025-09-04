@@ -1,0 +1,100 @@
+/* Corpo dos testes */
+.testes-container {
+  background-color: #001321;
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Orbitron', sans-serif;
+  color: white;
+}
+
+/* Títulos */
+.teste-titulo h1 {
+  font-family: 'Anton', sans-serif;
+  font-size: 3vw;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  text-transform: uppercase;
+}
+
+/* Cartão das Perguntas */
+.card-pergunta {
+  background: rgba(7, 5, 110, 0.76);
+  backdrop-filter: blur(5px);
+  border-radius: 30px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+  
+  width: 100%;
+  max-width: 1000px;     /* Igual ao <Title /> */
+  margin: 1rem auto;     /* Centraliza corretamente */
+}
+
+
+/* Prompt da pergunta */
+.prompt-pergunta {
+  background-color: #004080;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Slider novo */
+.MuiSlider-root {
+  color: #1E90FF;
+  height: 6px;
+  border-radius: 4px;
+}
+
+.MuiSlider-thumb {
+  width: 20px;
+  height: 20px;
+  background-color: #1E90FF;
+  border: 2px solid white;
+}
+
+/* Botão Enviar */
+.button-submit button {
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  background-color: #1E90FF;
+  color: white;
+  border-radius: 12px;
+  text-transform: uppercase;
+  transition: background 0.3s ease;
+}
+
+.button-submit button:hover {
+  background-color: #0a6dc2;
+}
+
+/* Fundo com imagem gradiente preta e fixo */
+.testes-background {
+  width: 100vw;
+  min-height: 100vh; /* Permite que o conteúdo cresça além da altura da janela */
+  background: 
+    url('/public/img/soldadofundoteste.png') no-repeat left center, /* Imagem do soldado no lado direito */
+    url('/public/img/pmnovofuzil.png') no-repeat right center, /* Nova imagem no lado esquerdo */
+    linear-gradient(to right, rgba(187, 176, 176, 0.164), rgba(87, 77, 77, 0)); /* Gradiente preto */
+  background-color: black; /* Fundo preto */
+  background-size: auto 95%, 40% auto, cover; /* Ajusta a imagem para ocupar toda a altura */
+  background-attachment: fixed; /* Congela o fundo ao rolar */
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column; /* Permite que o conteúdo seja empilhado verticalmente */
+  justify-content: flex-start; /* Alinha o conteúdo ao topo */
+  align-items: center;
+  padding: 40px 20px; /* Espaçamento interno */
+  box-sizing: border-box; /* Inclui padding no cálculo do tamanho */
+  overflow: hidden; /* Remove qualquer overflow indesejado */
+}
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+  .card-pergunta {
+    width: 95%; /* Ajusta para quase toda a largura da tela */
+  }
+}
